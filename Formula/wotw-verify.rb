@@ -2,27 +2,27 @@ class WotwVerify < Formula
   desc "Customer-verifiable trust primitive for wotw Compliance Packs"
   homepage "https://github.com/3030-Labs/wotw-verify"
   license "Apache-2.0"
-  version "0.1.0"
+  version "0.1.1"
 
   on_macos do
     on_arm do
       url "https://github.com/3030-Labs/wotw-verify/releases/download/v#{version}/wotw-verify_#{version}_darwin_arm64.tar.gz"
-      sha256 "f47b506cd77ecd3f81f16884b2519f6136f16a35b03ab3453810fb5540ca2b2a"
+      sha256 "39616288c1fd64387a82039e6d4085cf902d6a1f612536711a9835207f2368db"
     end
     on_intel do
       url "https://github.com/3030-Labs/wotw-verify/releases/download/v#{version}/wotw-verify_#{version}_darwin_x86_64.tar.gz"
-      sha256 "6c81c10072e6452f1642246cb1d11eddf9a274b02fa5f062f0aa789afe30ca80"
+      sha256 "b1a39d550449bc5c427757d021fe68e70724c61d3581b338e6c5b0e6491aeae7"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/3030-Labs/wotw-verify/releases/download/v#{version}/wotw-verify_#{version}_linux_arm64.tar.gz"
-      sha256 "11e6c05ba3120c459c0a73cf742fecff575685871b7d6d105b89c754016ea65b"
+      sha256 "d35e454bd23dc03f351020efd92bcf67465907e16d0f6b9f9577a99223444ece"
     end
     on_intel do
       url "https://github.com/3030-Labs/wotw-verify/releases/download/v#{version}/wotw-verify_#{version}_linux_x86_64.tar.gz"
-      sha256 "1d6b45a25032bc543a07f53cf7bb8fea0d7d183cd7fb1322cd36ac3f56a61361"
+      sha256 "53176e81b1fb0900eef0d0644bad6c31ea081f973625003087981fec45a9c576"
     end
   end
 
